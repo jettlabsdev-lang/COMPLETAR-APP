@@ -1,0 +1,58 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+@import '@fontsource/poppins/400.css';
+@import '@fontsource/poppins/500.css';
+@import '@fontsource/poppins/600.css';
+@import '@fontsource/poppins/700.css';
+
+@theme inline {
+  --color-hubup-red: #e53935;
+  --color-hubup-dark: #212121;
+  --color-hubup-muted: #757575;
+  --color-hubup-bg: #f4f5f7;
+  --color-background: #f4f5f7;
+  --color-foreground: #212121;
+  --color-card: #ffffff;
+  --color-card-foreground: #212121;
+  --color-popover: #ffffff;
+  --color-popover-foreground: #212121;
+  --color-primary: #e53935;
+  --color-primary-foreground: #ffffff;
+  --color-secondary: #f4f5f7;
+  --color-secondary-foreground: #212121;
+  --color-muted: #f4f5f7;
+  --color-muted-foreground: #757575;
+  --color-accent: #f7f7f7;
+  --color-accent-foreground: #212121;
+  --color-destructive: #e53935;
+  --color-border: #ebebeb;
+  --color-input: #ebebeb;
+  --color-ring: #e53935;
+  --color-success: #22c55e;
+  --color-warning: #f59e0b;
+  --color-danger: #ef4444;
+  --color-info: #3b82f6;
+  --radius-sm: 0.5rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 1rem;
+  --radius-xl: 1.25rem;
+  --font-sans: 'Poppins', ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  html {
+    @apply antialiased;
+  }
+
+  body {
+    @apply m-0 min-h-svh bg-hubup-bg font-sans text-hubup-dark;
+  }
+
+  #root {
+    @apply min-h-svh;
+  }
+}
